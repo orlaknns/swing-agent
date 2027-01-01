@@ -144,8 +144,8 @@
     "DECK"
   ],
   "count": 20,
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31 20:50 UTC",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01 21:13 UTC",
   "source": "curated",
   "fetchError": "Finviz no disponible \u2014 usando lista curada de position trading",
   "criteria": {
